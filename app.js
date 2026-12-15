@@ -7,13 +7,21 @@ const WEAPON_DATA = {
 
 const SEEKER_OF_MIGHT_MULTIPLIER = 1.10;
 const WEAPON_PERK_BONUS = 0.20;
+const TEMPERING_QUALITY_TIERS = ["Fine", "Superior", "Exquisite", "Flawless", "Epic", "Legendary"];
 const savedResults = [];
 
 const $ = (id) => document.getElementById(id);
 const numberValue = (id) => Number($(id).value) || 0;
 const checked = (id) => $(id).checked;
 
-function calculateTemperingBonus(smithingLevel, hasPerk, enchantmentBonus, potionBonus, seekerOfMight, isChest = false) {
+function getTemperingTier(qualityLevel) {
+  const qualityStep = Math.floor(qualityLevel);
+  if (qualityStep <= 0) return "None";
+  if (qualityStep <= TEMPERING_QUALITY_TIERS.length) return TEMPERING_QUALITY_TIERS[qualityStep - 1];
+  return `Legendary (${qualityStep - TEMPERING_QUALITY_TIERS.length + 1})`;
+}
+
+function calculateTempering(smithingLevel, hasPerk, enchantmentBonus, potionBonus, seekerOfMight, isChest = false) {
   const effectiveSkill =
     (smithingLevel - 13.29) *
       (1 + (hasPerk ? 1 : 0)) *
@@ -23,7 +31,10 @@ function calculateTemperingBonus(smithingLevel, hasPerk, enchantmentBonus, potio
     13.29;
 
   const qualityLevel = (effectiveSkill + 38) * 3 / 103;
-  return (3.6 * Math.floor(qualityLevel) - 1.6) * (isChest ? 1 : 0.5);
+  return {
+    improvement: (3.6 * Math.floor(qualityLevel) - 1.6) * (isChest ? 1 : 0.5),
+    tier: getTemperingTier(qualityLevel)
+  };
 }
 
 function calculateDisplayedDamage(baseDamage, ammoDamage, skillLevel, perkRank, fortifyEnchantment, fortifyPotion, seekerOfMight, temperImprovement) {
@@ -67,9 +78,10 @@ function getInputsAndResults() {
   const smithingEnchantment = tempering ? numberValue("smithingEnchantment") / 100 : 0;
   const smithingPotion = tempering ? numberValue("smithingPotion") / 100 : 0;
   const smithingSeeker = tempering && checked("smithingSeeker");
-  const temperImprovement = tempering
-    ? calculateTemperingBonus(smithingLevel, smithingPerk, smithingEnchantment, smithingPotion, smithingSeeker)
-    : 0;
+  const temperingResult = tempering
+    ? calculateTempering(smithingLevel, smithingPerk, smithingEnchantment, smithingPotion, smithingSeeker)
+    : { improvement: 0, tier: "None" };
+  const temperImprovement = temperingResult.improvement;
 
   const displayedDamage = calculateDisplayedDamage(
     baseDamage, ammoDamage, skillLevel, perkRank, enchantmentBonus, potionBonus, seekerOfMight, temperImprovement
@@ -81,7 +93,7 @@ function getInputsAndResults() {
   return {
     weaponType, baseDamage, ammoDamage, skillLevel, perkRank, enchantmentBonus, potionBonus,
     hasPowerPerk, hasGloves, seekerOfMight, tempering, smithingLevel, smithingPerk,
-    smithingEnchantment, smithingPotion, smithingSeeker, temperImprovement,
+    smithingEnchantment, smithingPotion, smithingSeeker, temperImprovement, temperingTier: temperingResult.tier,
     displayedDamage, powerAttack, sneakAttack, powerSneakAttack
   };
 }
@@ -108,6 +120,8 @@ function updateWeaponFields() {
 function updateResults() {
   updateWeaponFields();
   $("smithingFields").classList.toggle("hidden", !checked("tempering"));
+  $("temperingResult").classList.toggle("hidden", !checked("tempering"));
+  $("temperingImprovementResult").classList.toggle("hidden", !checked("tempering"));
   $("skillLevelValue").textContent = $("skillLevel").value;
   $("perkRankValue").textContent = $("perkRank").value;
   $("smithingLevelValue").textContent = $("smithingLevel").value;
@@ -120,6 +134,8 @@ function updateResults() {
   $("powerAttack").textContent = r.powerAttack.toFixed(1);
   $("sneakAttack").textContent = r.sneakAttack.toFixed(1);
   $("powerSneakAttack").textContent = r.powerSneakAttack.toFixed(1);
+  $("temperingTier").textContent = r.temperingTier;
+  $("smithingImprovement").textContent = r.temperImprovement.toFixed(1);
 }
 
 function renderSavedResults() {
@@ -161,6 +177,7 @@ function saveResult() {
     "Smithing Enchantments": r.smithingEnchantment,
     "Smithing Potion": r.smithingPotion,
     "Smithing Seeker of Might bonus": r.smithingSeeker,
+    "Smithing Quality Tier": r.temperingTier,
     "Smithing Improvement Amount": r.temperImprovement,
     "Displayed Damage": Math.floor(r.displayedDamage),
     "Actual Damage": r.displayedDamage,
