@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>Skyrim Armor Calculator</title>
+  <meta name="description" content="Calculate armor rating, physical damage reduction and the Skyrim armor cap." />
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../vendor/pico.min.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <script defer src="../js/shared/inputs.js"></script>
+  <script defer src="../js/shared/tempering.js"></script>
+  <script defer src="../js/shared/compare.js"></script>
+  <script defer src="../js/armor-math.js"></script>
+  <script defer src="../js/armor.js"></script>
+</head>
+<body>
+  <main class="container app-shell">
+    <header class="page-header">
+      <div class="title-row">
+        <div>
+          <p class="eyebrow"><a href="../index.html">‹ Skyrim Calculators</a></p>
+          <h1>Armor Calculator</h1>
+        </div>
+      </div>
+      <p class="lede">Start with Elven Gilded armor.Add a shield or adjust individual pieces to compare builds.</p>
+    </header>
+
+    <aside class="damage-dock" aria-live="polite">
+      <span class="damage-dock-label">Displayed Armor Rating</span>
+      <strong id="subtotal">0</strong>
+      <small id="equipped">4 of 5 equipped</small>
+    </aside>
+    <section class="calculator-grid">
+      <div class="input-stack">
+        <article>
+          <header><h2>Skills &amp; Perks</h2></header>
+          <div class="form-grid" id="skills"></div>
+          <p class="muted armor-help">Fit requires four body pieces of one armor type. Enable Matching Set only if you have the perk and all four pieces match. The shield can be either type.</p>
+          <small id="fit-note"></small>
+        </article>
+        <article>
+          <header><h2>Spells &amp; Effects</h2></header>
+          <div class="form-grid">
+            <label>Flesh Spell
+              <select id="flesh">
+                <option value="0">None</option>
+                <option value="40">Oakflesh (+40)</option>
+                <option value="60">Stoneflesh (+60)</option>
+                <option value="80">Ironflesh (+80)</option>
+                <option value="100">Ebonyflesh (+100)</option>
+              </select>
+            </label>
+            <label>Mage Armor Rank
+              <select id="mage">
+                <option value="0">0 · No bonus</option>
+                <option value="1">1 · ×2</option>
+                <option value="2">2 · ×2.5</option>
+                <option value="3">3 · ×3</option>
+              </select>
+            </label>
+            <label>Dragon Aspect
+              <select id="dragon">
+                <option value="0">None</option>
+                <option value="25">One word (+25)</option>
+                <option value="100">Two or three words (+100)</option>
+              </select>
+            </label>
+            <label>Full Set Bonus
+              <select id="setBonus">
+                <option value="0">None</option>
+                <option value="nightingale">Nightingale (+25)</option>
+                <option value="shrouded">Shrouded (+25)</option>
+                <option value="deathbrand">Deathbrand (+100)</option>
+              </select>
+            </label>
+          </div>
+          <label class="switch-line"><input type="checkbox" role="switch" id="lord">The Lord Stone (+50)</label>
+          <p class="muted armor-help" id="mage-note"></p>
+          <p class="muted armor-help" id="set-note"></p>
+        </article>
+        <div>
+          <h2>Equipment</h2>
+          <p class="muted armor-help">Each enabled slot counts as equipped, temperable armor and adds 25 hidden AR. Turn off slots with clothing, robes or no equipment.</p>
+        </div>
+        <div class="input-stack" id="slots"></div>
+      </div>
+      <aside class="results-column">
+        <article>
+          <header class="results-header">
+            <div><p class="eyebrow">Live Result</p><h2>Physical Protection</h2></div>
+            <span class="live-dot" aria-label="Updates automatically"></span>
+          </header>
+          <div class="result-list result-list-always">
+            <div><span>Damage Reduction</span><strong id="reduction"></strong></div>
+          </div>
+          <progress id="cap-meter" aria-label="Physical damage reduction out of 80 percent" max="80" value="0"></progress>
+          <div id="remaining"></div>
+          <div class="result-list" id="totals">
+            <div><span>Displayed Armor Rating</span><strong id="total"></strong></div>
+            <div><span>Hidden Armor</span><strong id="hidden-ar"></strong></div>
+            <div><span>Displayed AR for 80% Cap</span><strong id="cap"></strong></div>
+          </div>
+          <details class="result-details" open>
+            <summary>Rating by Slot</summary>
+            <div class="result-list" id="pieces"></div>
+          </details>
+          <p class="muted armor-help">Estimates physical damage reduction before armor penetration. The displayed rating excludes hidden armor.</p>
+        </article>
+        <article id="comparison"></article>
+      </aside>
+    </section>
+    <footer class="site-footer">
+      <div>UESP references · <a href="https://en.uesp.net/wiki/Skyrim:Armor#Armor_Rating">Armor Rating</a> ·
+        <a href="https://en.uesp.net/wiki/Skyrim:Armor#Armor_Cap">Armor Cap</a> ·
+        <a href="https://en.uesp.net/wiki/Skyrim:Alteration#Mage_Armor_and_Exceptions">Mage Armor</a></div>
+      <div>
+        <a href="https://github.com/TriangleSteve/SkyrimCalculators/" target="_blank" rel="noreferrer"><img class="github-icon" src="../assets/icons/github.svg" alt="">View source on GitHub</a> · Fork · Star · Submit a pull request
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

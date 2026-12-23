@@ -1,17 +1,50 @@
-# Skyrim Weapon Damage Calculator
+# Skyrim Calculators
 
-A static, mobile-friendly Skyrim weapon damage calculator designed for GitHub Pages.
+Open `index.html` and choose **Weapon Damage**, **Enchanting** or **Armor**. All three pages work offline and on GitHub Pages. Use the link above each title to return home.
 
-## Stack
+## Project layout
 
-- HTML
-- JavaScript
-- Pico CSS via CDN
-- Small custom CSS layer
-- No server, Python runtime, or build step required
+- `pages/` contains the three calculator pages.
+- `js/shared/` contains input helpers, comparison and CSV controls, and the shared tempering formula.
+- `js/weapon.js` and `js/armor.js` control their respective pages. `js/enchanting/` contains enchanting data, math and controls.
+- `assets/` contains styles and icons, including the GitHub mark from [Simple Icons](https://simpleicons.org/).
+- `vendor/` contains Pico CSS. Run `node --test` from the root for the formula tests in `tests/`.
 
+When upgrading from v2, replace the old site files with this folder’s contents. Remove the old root calculator HTML, CSS, SVG and JS files. Keep the repository’s hidden Git files.
 
-## How to use
+## Armor
+
+Start with four Elven Gilded pieces (Head 13, Torso 35, Arms 8, Legs 8). Shield starts off with 21 base AR available when enabled. Each base rating field links to the [UESP armor tables](https://en.uesp.net/wiki/Skyrim:Armor#Light_Armor). The default skills are 100 with rank 5 in each basic armor perk. Set perks, tempering and effects start off. This gives 184 displayed armor, 100 hidden armor and 34.08% physical damage reduction.
+
+Turn off empty slots or slots with clothing. Switching a slot off preserves its values. Each equipped piece uses its own armor type, base rating, and either a manual tier through Legendary (30) or its own smithing inputs. Torso receives the full improvement, other slots receive half. Fortify inputs take additional skill points.
+
+### How the calculation works
+
+The player model in `js/armor-math.js` follows the approximate [UESP Armor Rating formula](https://en.uesp.net/wiki/Skyrim:Armor#Armor_Rating) and its worked Dragonscale example. It rounds up after applying skill to base plus tempering, before multiplying by applicable perks. A shield uses its selected armor skill and inherits eligible body set multipliers, even across armor types. It does not receive Agile Defender or Juggernaut. The shield never determines whether the four body slots qualify.
+
+Enable Matching Set only when you have the perk and the four body pieces match. Choose a named bonus only when wearing that complete set. The calculator checks for four light pieces for these named bonuses, but cannot infer item identities from ratings. A named bonus leaves your base ratings untouched.
+
+The sticky number rounds the displayed rating to the nearest integer. The breakdown preserves fractional values. Physical reduction uses the unrounded sum plus 25 hidden points per equipped piece, multiplied by 0.12% and capped at 80%. The [armor cap](https://en.uesp.net/wiki/Skyrim:Armor#Armor_Cap) target is expressed in whole displayed points. This estimate excludes blocking, armor penetration, spell resistance and special equipment keyword exceptions.
+
+### Effect references
+
+- [Alteration](https://en.uesp.net/wiki/Skyrim:Alteration) covers Oakflesh through Ebonyflesh and the Mage Armor multipliers. Only a shield may be equipped for the multiplier in this model.
+- [Dragon Aspect](https://en.uesp.net/wiki/Skyrim:Dragon_Aspect) adds 25 with one word or 100 total with two or three. [The Lord Stone](https://en.uesp.net/wiki/Skyrim:The_Lord_Stone) adds 50.
+- [Nightingale and Shrouded](https://en.uesp.net/wiki/Skyrim:Powers) add 25 each. [Deathbrand](https://en.uesp.net/wiki/Skyrim:Deathbrand_Helm) adds 100. These flat effects count toward displayed rating, separately from hidden armor.
+
+## Compare & Export
+
+All three calculators keep their own list on the current page. Name and save each build, then download the CSV before navigating away. Clear saved removes all rows on that page. Armor compares displayed AR and physical damage reduction. Its CSV also records the cap, hidden armor, skills, effects, and equipment and tempering details for each slot. Enchanting exports the selected effect, active perks, patch mode, inputs and result.
+
+## Enchanting
+
+Choose apparel or weapon, then an effect. Set skill, Enchanter rank and any applicable perks. The breakdown updates immediately. Apparel uses soul size. Weapons show maximum magnitude and omit charge counts. The Unofficial Skyrim Patch option defaults to off. Vanilla adds potion strength to effective skill. Enabling the patch applies the potion as a multiplier.
+
+The effect data, formulas and tests come from [vedjuk/skyrim-calcs](https://github.com/vedjuk/skyrim-calcs) under the [Unlicense](Enchanting-LICENSE.txt). The UI uses the same dark theme as the weapon page with [Pico CSS](vendor/Pico-LICENSE.md) bundled locally. Run `node --test` for the optional formula tests.
+
+## Weapon damage
+
+The tempering tier uses the same floored quality level as the damage formula. Levels 1–6 are Fine, Superior, Exquisite, Flawless, Epic and Legendary. Higher levels display as Legendary (2), Legendary (3) and so on. The number after the tier with a plus sign is the base damage added before combat multipliers. Export saved builds before leaving the page.
 
 1. Choose the weapon type and enter its base damage. Archery also lets you enter ammunition damage.
 2. Set your relevant weapon skill, perk rank, enchantment bonuses, potion bonus, and any optional combat perks or buffs.
@@ -33,7 +66,7 @@ Open `index.html` directly in a browser, or serve the folder with any simple sta
 5. Select the branch and the root (`/`) folder.
 6. Save.
 
-The app is fully client-side. Saved comparison rows live only in the current browser tab until exported to CSV.
+The app is fully client-side. Saved comparison rows live only on the current calculator page.
 
 ## Source and contributions
 

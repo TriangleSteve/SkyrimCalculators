@@ -5,26 +5,7 @@ const WEAPON_DATA = {
   "Dagger": { skillName: "One-handed", perkName: "Armsman", powerName: "Savage Strike", sneakMultiplier: 15.0 }
 };
 
-const SEEKER_OF_MIGHT_MULTIPLIER = 1.10;
 const WEAPON_PERK_BONUS = 0.20;
-const savedResults = [];
-
-const $ = (id) => document.getElementById(id);
-const numberValue = (id) => Number($(id).value) || 0;
-const checked = (id) => $(id).checked;
-
-function calculateTemperingBonus(smithingLevel, hasPerk, enchantmentBonus, potionBonus, seekerOfMight, isChest = false) {
-  const effectiveSkill =
-    (smithingLevel - 13.29) *
-      (1 + (hasPerk ? 1 : 0)) *
-      (1 + enchantmentBonus) *
-      (1 + potionBonus) *
-      (seekerOfMight ? SEEKER_OF_MIGHT_MULTIPLIER : 1.0) +
-    13.29;
-
-  const qualityLevel = (effectiveSkill + 38) * 3 / 103;
-  return (3.6 * Math.floor(qualityLevel) - 1.6) * (isChest ? 1 : 0.5);
-}
 
 function calculateDisplayedDamage(baseDamage, ammoDamage, skillLevel, perkRank, fortifyEnchantment, fortifyPotion, seekerOfMight, temperImprovement) {
   return (
@@ -67,9 +48,9 @@ function getInputsAndResults() {
   const smithingEnchantment = tempering ? numberValue("smithingEnchantment") / 100 : 0;
   const smithingPotion = tempering ? numberValue("smithingPotion") / 100 : 0;
   const smithingSeeker = tempering && checked("smithingSeeker");
-  const temperImprovement = tempering
-    ? calculateTemperingBonus(smithingLevel, smithingPerk, smithingEnchantment, smithingPotion, smithingSeeker)
-    : 0;
+  const { improvement: temperImprovement, tier: temperTier } = tempering
+    ? calculateTempering(smithingLevel, smithingPerk, smithingEnchantment, smithingPotion, smithingSeeker)
+    : { improvement: 0, tier: "" };
 
   const displayedDamage = calculateDisplayedDamage(
     baseDamage, ammoDamage, skillLevel, perkRank, enchantmentBonus, potionBonus, seekerOfMight, temperImprovement
@@ -81,7 +62,7 @@ function getInputsAndResults() {
   return {
     weaponType, baseDamage, ammoDamage, skillLevel, perkRank, enchantmentBonus, potionBonus,
     hasPowerPerk, hasGloves, seekerOfMight, tempering, smithingLevel, smithingPerk,
-    smithingEnchantment, smithingPotion, smithingSeeker, temperImprovement,
+    smithingEnchantment, smithingPotion, smithingSeeker, temperImprovement, temperTier,
     displayedDamage, powerAttack, sneakAttack, powerSneakAttack
   };
 }
@@ -114,7 +95,11 @@ function updateResults() {
 
   const r = getInputsAndResults();
   $("stickyDamage").textContent = Math.round(r.displayedDamage);
-  $("stickyWeapon").textContent = r.weaponType;
+  $("stickyWeapon").textContent = [r.weaponType, r.temperTier].filter(Boolean).join(" · ");
+  $("temperRow").classList.toggle("hidden", !r.tempering);
+  $("temperTier").textContent = r.tempering
+    ? `${r.temperTier} (+${Number(r.temperImprovement.toFixed(1))})`
+    : "";
   $("actualDamage").textContent = r.displayedDamage.toFixed(1);
   $("normalAttack").textContent = r.displayedDamage.toFixed(1);
   $("powerAttack").textContent = r.powerAttack.toFixed(1);
@@ -122,29 +107,9 @@ function updateResults() {
   $("powerSneakAttack").textContent = r.powerSneakAttack.toFixed(1);
 }
 
-function renderSavedResults() {
-  const tbody = $("savedResults");
-  tbody.replaceChildren();
-  savedResults.forEach((result) => {
-    const row = document.createElement("tr");
-    [result.Name, result["Weapon Type"], result["Displayed Damage"]].forEach((value) => {
-      const cell = document.createElement("td");
-      cell.textContent = value;
-      row.appendChild(cell);
-    });
-    tbody.appendChild(row);
-  });
-
-  const hasResults = savedResults.length > 0;
-  $("savedResultsWrap").classList.toggle("hidden", !hasResults);
-  $("downloadCsv").disabled = !hasResults;
-  $("clearResults").disabled = !hasResults;
-}
-
-function saveResult() {
+function weaponSnapshot() {
   const r = getInputsAndResults();
-  savedResults.push({
-    "Name": $("resultName").value.trim(),
+  return {
     "Weapon Type": r.weaponType,
     "Base Damage": r.baseDamage,
     "Ammo Damage (if applicable)": r.ammoDamage,
@@ -161,45 +126,22 @@ function saveResult() {
     "Smithing Enchantments": r.smithingEnchantment,
     "Smithing Potion": r.smithingPotion,
     "Smithing Seeker of Might bonus": r.smithingSeeker,
+    "Tempering Tier": r.temperTier,
     "Smithing Improvement Amount": r.temperImprovement,
-    "Displayed Damage": Math.floor(r.displayedDamage),
+    "Displayed Damage": Math.round(r.displayedDamage),
     "Actual Damage": r.displayedDamage,
     "Power Attack Damage": r.powerAttack,
     "Sneak Attack Damage": r.sneakAttack,
     "Power Sneak Attack Damage": r.powerSneakAttack
-  });
-  renderSavedResults();
+
+  };
 }
 
-function csvEscape(value) {
-  const s = String(value ?? "");
-  return /[",\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
-}
-
-function downloadCsv() {
-  if (!savedResults.length) return;
-  const headers = Object.keys(savedResults[0]);
-  const rows = [headers.join(","), ...savedResults.map((row) => headers.map((h) => csvEscape(row[h])).join(","))];
-  const blob = new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = "results.csv";
-  link.click();
-  URL.revokeObjectURL(url);
-}
-
-document.querySelectorAll("input, select").forEach((el) => {
-  el.addEventListener("input", updateResults);
-  el.addEventListener("change", updateResults);
+setupComparison({
+  columns: ["Name", "Weapon Type", "Displayed Damage"],
+  example: "Dragonbone Sword, no potion",
+  filename: "results.csv",
+  snapshot: weaponSnapshot
 });
-
-$("saveResult").addEventListener("click", saveResult);
-$("downloadCsv").addEventListener("click", downloadCsv);
-$("clearResults").addEventListener("click", () => {
-  savedResults.length = 0;
-  renderSavedResults();
-});
-
+document.querySelector(".input-stack").addEventListener("input", updateResults);
 updateResults();
-renderSavedResults();
