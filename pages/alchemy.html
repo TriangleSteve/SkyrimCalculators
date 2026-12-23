@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>Skyrim Alchemy Calculator</title>
+  <meta name="description" content="Discover Skyrim potions and poisons by ingredient or effect." />
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../vendor/pico.min.css" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <script defer src="../js/shared/inputs.js"></script>
+  <script defer src="../js/shared/compare.js"></script>
+  <link rel="stylesheet" href="../assets/css/alchemy.css">
+  <script defer src="../data/alchemy.js"></script>
+  <script defer src="../js/alchemy/math.js"></script>
+  <script defer src="../js/alchemy/page.js"></script>
+</head>
+<body>
+  <main class="container app-shell">
+    <header class="page-header">
+      <div class="title-row">
+        <div>
+          <p class="eyebrow"><a href="../index.html">‹ Skyrim Calculators</a></p>
+          <h1>Alchemy Calculator</h1>
+        </div>
+      </div>
+      <p class="lede">Mix two or three ingredients, or search for recipes that share your chosen effects.</p>
+    </header>
+
+    <aside class="damage-dock" aria-live="polite">
+      <span class="damage-dock-label" id="metric">Potion value · gold</span>
+      <strong id="amount">—</strong>
+      <small id="headline"></small>
+    </aside>
+    <div class="mode-bar" role="group" aria-label="Alchemy mode">
+      <button id="mix-mode" aria-pressed="true">Mix ingredients</button>
+      <button id="find-mode" aria-pressed="false">Find by effect</button>
+    </div>
+    <section class="calculator-grid">
+      <div class="input-stack">
+        <article id="mix">
+          <header class="results-header"><h2>Ingredients</h2><button class="text-btn" id="reset">Clear mix</button></header>
+          <div id="ingredients"></div>
+          <small class="muted">An effect appears when at least two ingredients share it. CC marks Creation Club ingredients.</small>
+        </article>
+        <article id="find" hidden>
+          <header class="results-header"><h2>Required Effects</h2><button class="text-btn" id="clear-effects">Clear effects</button></header>
+          <div id="tags"></div>
+          <div id="effect-picker"></div>
+          <div class="form-grid">
+            <label>Ingredients per recipe
+              <select id="size"><option value="0">Two or three</option><option value="2">Two only</option><option value="3">Three only</option></select>
+            </label>
+            <label>Compare magnitude &amp; duration for
+              <select id="focus-effect"></select>
+            </label>
+          </div>
+          <fieldset class="check-list">
+            <label><input type="checkbox" role="switch" id="cc" checked>Include Creation Club ingredients</label>
+            <label><input type="checkbox" role="switch" id="useful" checked>Require each ingredient to share a resulting effect</label>
+          </fieldset>
+          <p class="muted help">Every selected effect must survive Purity. Recipes may also have other effects.</p>
+          <button class="text-btn" id="mobile-jump" hidden>View recipes ↓</button>
+        </article>
+        <article id="settings">
+          <header><h2>Skill &amp; Perks</h2></header>
+          <div class="form-grid">
+            <label>Alchemy Skill
+              <span class="range-row"><input id="skill" type="range" min="15" max="100" value="100"><output id="skill-value">100</output></span>
+            </label>
+            <label>Alchemist Rank
+              <span class="range-row"><input id="rank" type="range" min="0" max="5" value="0"><output id="rank-value">0</output></span>
+            </label>
+          </div>
+          <label>Total Fortify Alchemy from gear (%)
+            <input id="gear" type="number" min="0" step="any" value="0" inputmode="decimal">
+          </label>
+          <fieldset class="check-list">
+            <label><input type="checkbox" role="switch" id="physician">Physician (+25% to restore effects)</label>
+            <label><input type="checkbox" role="switch" id="benefactor">Benefactor (+25% to beneficial potion effects)</label>
+            <label><input type="checkbox" role="switch" id="poisoner">Poisoner (+25% to harmful poison effects)</label>
+            <label><input type="checkbox" role="switch" id="seeker">Seeker of Shadows (+10%)</label>
+            <label><input type="checkbox" role="switch" id="purity">Purity (remove opposing effects)</label>
+          </fieldset>
+        </article>
+      </div>
+      <aside class="results-column">
+        <article>
+          <header class="results-header"><div><p class="eyebrow">Live Result</p><h2 id="result-title">Your mixture</h2></div><span class="live-dot"></span></header>
+          <div id="result"></div>
+          <button type="button" id="show-matches" hidden>View recipes ↓</button>
+        </article>
+        <article id="comparison"></article>
+      </aside>
+    </section>
+    <article id="recipes" hidden>
+      <header class="results-header"><h2 id="matches" tabindex="-1">Matching Recipes</h2><button id="back" class="text-btn">Edit search ↑</button></header>
+      <div class="recipe-tools">
+        <span id="focus-label"></span>
+        <label>Sort by
+          <select id="sort">
+            <option value="gold">Total gold</option><option value="magnitude">Magnitude</option>
+            <option value="duration">Duration</option><option value="count">Effect count</option>
+          </select>
+        </label>
+        <button id="order" class="outline" type="button">Highest first ↓</button>
+      </div>
+      <table id="recipe-table">
+        <thead><tr><th>Ingredients</th><th>Effects</th><th>Magnitude</th><th>Duration</th><th>Gold</th><th>Inspect</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="muted" id="empty"></p>
+      <div class="pager"><button id="prev" class="secondary">Previous</button><span id="page-count" aria-live="polite"></span><button id="next" class="secondary">Next</button></div>
+    </article>
+    <footer class="site-footer">
+      <div>Adapted from <a href="https://en.uesp.net/wiki/Skyrim:Alchemy_Effects" target="_blank" rel="noreferrer">UESP contributors · Alchemy Effects</a>
+        (<a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>) ·
+        <a href="../data/alchemy.csv" download>Download ingredient data (CSV)</a></div>
+      <div>Gold is the estimated base value before barter. Some special ingredients use approximate modifiers.</div>
+      <a href="https://github.com/TriangleSteve/SkyrimCalculators/" target="_blank" rel="noreferrer"><img class="github-icon" src="../assets/icons/github.svg" alt="">View source on GitHub</a>
+    </footer>
+  </main>
+  <script defer src="../js/shared/analytics.js"></script>
+</body>
+</html>

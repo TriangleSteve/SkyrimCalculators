@@ -576,8 +576,8 @@ input[type="checkbox"][role="switch"]::before {
   margin-right: .35em;
   vertical-align: -.18em;
 }
-.home { max-width: 1120px; }
-.choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.home { max-width: 960px; padding-top: clamp(2rem, 6vh, 5rem); }
+.choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 840px) {
   .home { max-width: 540px; padding-top: 2rem; }
   .choices { grid-template-columns: 1fr; }

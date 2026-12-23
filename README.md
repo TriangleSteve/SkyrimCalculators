@@ -1,16 +1,31 @@
 # Skyrim Calculators
 
-Open `index.html` and choose **Weapon Damage**, **Enchanting** or **Armor**. All three pages work offline and on GitHub Pages. Use the link above each title to return home.
+Open `index.html` and choose **Weapon Damage**, **Enchanting**, **Armor** or **Alchemy**. All four calculators work offline and on GitHub Pages. Use the link above each title to return home.
 
 ## Project layout
 
-- `pages/` contains the three calculator pages.
+- `pages/` contains the four calculator pages.
 - `js/shared/` contains input helpers, comparison and CSV controls, and the shared tempering formula.
 - `js/weapon.js` and `js/armor.js` control their respective pages. `js/enchanting/` contains enchanting data, math and controls.
+- `js/alchemy/` contains the brewing and search logic. See [data notes](data/README.md) for the editable CSV and offline copy.
 - `assets/` contains styles and icons, including the GitHub mark from [Simple Icons](https://simpleicons.org/).
 - `vendor/` contains Pico CSS. Run `node --test` from the root for the formula tests in `tests/`.
 
 When upgrading from v2, replace the old site files with this folder’s contents. Remove the old root calculator HTML, CSS, SVG and JS files. Keep the repository’s hidden Git files.
+
+## Alchemy
+
+**Mix ingredients** starts with Blue Mountain Flower and Wheat at skill 100 with no perks. Click a field and type part of a name, then select an option or press Enter. Add an optional third ingredient. Every effect shared by at least two distinct ingredients appears unless removed by Purity. The effect cards report strength, duration, gold and the ingredient controlling the effect. Save a mixture under Compare & Export to download its inputs and results.
+
+**Find by effect** requires every selected effect. Remove the default Restore Health tag for an unrelated search. The finder tests pairs and triples once each, and excludes Creation Club ingredients when requested. By default every ingredient must share a resulting effect. Turn off that filter to include otherwise unused third ingredients. Sort by total gold, effect count, or a selected effect’s magnitude or duration. Select **Mix** in a row to inspect and save it. Skills and perks carry over between modes.
+
+### Calculation and data notes
+
+The [Alchemy Effects table](https://en.uesp.net/wiki/Skyrim:Alchemy_Effects) supplies 684 rows covering 171 ingredients and 59 effects. Its row ordering within each effect controls ingredient priority. The highlighted scaling column determines whether strength modifies magnitude or duration. The effect with the highest pre-perk cost determines potion or poison, with alphabetical tie-breaking. Physician applies to the three Restore effects. Benefactor and Poisoner apply only to qualifying effects on the appropriate mixture. Purity excludes opposing effects before summing gold.
+
+Gold estimates use rounded internal magnitude and duration and floor each effect’s value. The listed value multipliers generally describe the change already caused by magnitude or duration. We avoid applying them twice. The implementation accounts for the Damage Health zero-duration exception, estimates hidden Cure and Ravage properties from the source ratios, and follows the [dedicated Slow page](https://en.uesp.net/wiki/Skyrim:Slow) for weaker variants when its details differ from the summary table. Estimated gold may differ from the game for uncommon combinations. No barter modifiers, mods or unofficial patch adjustments are applied.
+
+The [CSV](data/alchemy.csv) and its JavaScript copy adapt data from UESP contributors under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). See [data attribution and update instructions](data/README.md).
 
 ## Armor
 
@@ -34,7 +49,7 @@ The sticky number rounds the displayed rating to the nearest integer. The breakd
 
 ## Compare & Export
 
-All three calculators keep their own list on the current page. Name and save each build, then download the CSV before navigating away. Clear saved removes all rows on that page. Armor compares displayed AR and physical damage reduction. Its CSV also records the cap, hidden armor, skills, effects, and equipment and tempering details for each slot. Enchanting exports the selected effect, active perks, patch mode, inputs and result.
+All four calculators keep their own list on the current page. Name and save each build, then download the CSV before navigating away. Clear saved removes all rows on that page. Armor compares displayed AR and physical damage reduction. Its CSV also records the cap, hidden armor, skills, effects, and equipment and tempering details for each slot. Enchanting exports the selected effect, active perks, patch mode, inputs and result.
 
 ## Enchanting
 
@@ -75,3 +90,11 @@ The source code is available at [github.com/TriangleSteve/SkyrimCalculators](htt
 ## AI use disclosure
 
 AI assistance was used to help convert the original Python/Streamlit implementation into this static HTML, CSS, and JavaScript version. The calculator logic and behavior were adapted from the original app and reviewed during the conversion.
+
+## Cloudflare Web Analytics
+
+The homepage and each calculator load `js/shared/analytics.js`. It adds the Cloudflare beacon only on `trianglesteve.github.io` under `/SkyrimCalculators/`. Local files, localhost and other project paths skip the beacon. Update the hostname and path if you move the site.
+
+In Cloudflare Web Analytics, select the hostname and use **Add filter → Path** to inspect individual pages. For example, the armor calculator uses `/SkyrimCalculators/pages/armor.html`. A direct visit to `index.html` may appear separately from the project root. If you install the same token on other projects, unfiltered totals may include those projects too.
+
+For a new calculator under `pages/`, include `<script defer src="../js/shared/analytics.js"></script>` before the closing body tag. No calculator inputs or build names are explicitly sent by this integration.

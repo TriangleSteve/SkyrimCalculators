@@ -1,0 +1,685 @@
+effect_id,effect,ingredient,source,priority,value_multiplier,magnitude_multiplier,duration_multiplier,description,base_cost,base_mag,base_dur,value,positive,scales
+000AE722,Cure Disease,Charred Skeever Hide,Base,1,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Chokeweed,CC,2,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Hawk Feathers,Base,3,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Hunger Tongue,CC,4,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Red Kelp Gas Bladder,CC,5,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Scrib Jelly,CC,6,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Withering Moon,CC,7,0.36,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Felsaad Tern Feathers,DB,8,1,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Mudcrab Chitin,Base,9,1,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+000AE722,Cure Disease,Vampire Dust,Base,10,1,1,1,Cures all diseases.,0.5,5,0,21,True,magnitude
+00109ADD,Cure Poison,Ambrosia,CC,1,1.56,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Bittergreen Petals,CC,2,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Hunger Tongue,CC,3,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Imp Gall,CC,4,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Redwort Flower,CC,5,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Roobrush,CC,6,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+00109ADD,Cure Poison,Scrib Jelly,CC,7,1,1,1,Stops poison's continuing effects.,0.2,2,0,3,True,magnitude
+0003EB42,Damage Health,Jarrin Root,Base,1,158.5,100.0,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,River Betty,Base,2,34.5,2.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Emperor Parasol Moss,DB,3,19.7,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Nirnroot,Base,4,12.6,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Crimson Nirnroot,Base,5,3.3,3.0,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Chokeberry,CC,6,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Coda Flower,CC,7,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Deathbell,Base,8,1.6,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Fire Petal,CC,9,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Gnarl Bark,CC,10,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Imp Gall,CC,11,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Poison Bloom,DG,12,1.6,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Redwort Flower,CC,13,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Scalon Fin,CC,14,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Wisp Stalk Caps,CC,15,1.56,1.5,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Ectoplasm,Base,16,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Falmer Ear,Base,17,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Human Flesh,Base,18,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Human Heart,Base,19,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Imp Stool,Base,20,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Mort Flesh,CC,21,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Nightshade,Base,22,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Red Mountain Flower,Base,23,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Skeever Tail,Base,24,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Small Antlers,Base,25,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Troll Fat,Base,26,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003EB42,Damage Health,Void Salts,Base,27,1,1,1,Causes <mag> points of poison damage.,3.0,2,1,3,False,magnitude
+0003A2B6,Damage Magicka,Bittergreen Petals,CC,1,1.56,1.5,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Chokeweed,CC,2,1.56,1.5,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Butterfly Wing,Base,3,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Chaurus Eggs,Base,4,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Daedra Heart,Base,5,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Eye of Sabre Cat,Base,6,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Glow Dust,Base,7,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Hagraven Feathers,Base,8,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Hanging Moss,Base,9,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Human Heart,Base,10,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Jarrin Root,Base,11,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Luna Moth Wing,Base,12,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Mort Flesh,CC,13,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Namira's Rot,Base,14,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Nordic Barnacle,Base,15,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+0003A2B6,Damage Magicka,Trama Root,DB,16,1,1,1,Drains the target's Magicka by <mag> points.,2.2,3,0,52,False,magnitude
+00073F2B,Damage Magicka Regen,Daedroth Teeth,CC,1,2.14,1,2.0,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Minotaur Horn,CC,2,2.14,1,2.0,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Scalon Fin,CC,3,2.14,1,2.0,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Ancestor Moth Wing,DG,4,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Bear Claws,Base,5,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Blue Butterfly Wing,Base,6,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Blue Mountain Flower,Base,7,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Burnt Spriggan Wood,DB,8,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Chaurus Hunter Antennae,DG,9,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Chicken's Egg,Base,10,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Glow Dust,Base,11,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Hanging Moss,Base,12,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Hawk's Egg,HF,13,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Human Heart,Base,14,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Mort Flesh,CC,15,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Jarrin Root,Base,16,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Nightshade,Base,17,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Spider Egg,Base,18,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+00073F2B,Damage Magicka Regen,Spriggan Sap,Base,19,1,1,1,Decrease the target's Magicka regeneration by <mag>% for <dur> seconds.,0.5,100,5,265,False,duration
+0003A2C6,Damage Stamina,Crimson Nirnroot,Base,1,1,3.0,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Bog Beacon,CC,2,1.36,1.33,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Comberry,CC,3,1.36,1.33,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Marshmerrow,CC,4,1.36,1.33,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Ancestor Moth Wing,DG,5,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Ash Creep Cluster,DB,6,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Berit's Ashes,Base,7,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Blisterwort,Base,8,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Blue Butterfly Wing,Base,9,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Bone Meal,Base,10,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Canis Root,Base,11,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Chaurus Hunter Antennae,DG,12,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Cyrodilic Spadetail,Base,13,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Giant's Toe,Base,14,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Jarrin Root,Base,15,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Nirnroot,Base,16,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Rock Warbler Egg,Base,17,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+0003A2C6,Damage Stamina,Spider Egg,Base,18,1,1,1,Drain the target's Stamina by <mag> points.,1.8,3,0,43,False,magnitude
+00073F2C,Damage Stamina Regen,Bungler's Bane,CC,1,2.14,1,2.0,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Saltrice,CC,2,2.14,1,2.0,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Creep Cluster,Base,3,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Daedra Heart,Base,4,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Frost Mirriam,Base,5,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Giant's Toe,Base,6,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Histcarp,Base,7,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Juniper Berries,Base,8,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Large Antlers,Base,9,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Silverside Perch,Base,10,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Skeever Tail,Base,11,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Wheat,Base,12,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F2C,Damage Stamina Regen,Yellow Mountain Flower,DG,13,1,1,1,Decrease the target's Stamina regeneration by <mag>% for <dur> seconds.,0.3,100,5,159,False,duration
+00073F20,Fear,Bog Beacon,CC,1,2.14,2.0,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Elytra Ichor,CC,2,2.14,2.0,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Luminous Russula,CC,3,2.14,2.0,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Sload Soap,CC,4,2.14,2.0,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Blue Dartwing,Base,5,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Cyrodilic Spadetail,Base,6,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Daedra Heart,Base,7,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Gleamblossom,DG,8,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Green Butterfly Wing,CC,9,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Namira's Rot,Base,10,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Netch Jelly,DB,11,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Poison Bloom,DG,12,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Powdered Mammoth Tusk,Base,13,1,1,1,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+00073F20,Fear,Rot Scale,CC,14,0.14,1,0.16,Creatures and people up to level <mag> flee from combat for <dur> seconds.,5.0,1,30,120,False,magnitude
+0003EB24,Fortify Alteration,Blind Watcher's Eye,CC,1,1.27,1.25,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Screaming Maw,CC,2,1.27,1.25,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Sload Soap,CC,3,1.27,1.25,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Burnt Spriggan Wood,DB,4,1,1,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Grass Pod,Base,5,1,1,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,River Betty,Base,6,1,1,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Spriggan Sap,Base,7,1,1,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB24,Fortify Alteration,Wild Grass Pod,CC,8,1,1,1,Alteration spells last <mag>% longer for <dur> seconds.,0.2,4,60,47,True,magnitude
+0003EB23,Fortify Barter,Imp Gall,CC,1,2.14,2.0,1,You haggle for <mag>% better prices for <dur> seconds.,2.0,1,30,48,True,magnitude
+0003EB23,Fortify Barter,Butterfly Wing,Base,2,1,1,1,You haggle for <mag>% better prices for <dur> seconds.,2.0,1,30,48,True,magnitude
+0003EB23,Fortify Barter,Dragon's Tongue,Base,3,1,1,1,You haggle for <mag>% better prices for <dur> seconds.,2.0,1,30,48,True,magnitude
+0003EB23,Fortify Barter,Hagraven Claw,Base,4,1,1,1,You haggle for <mag>% better prices for <dur> seconds.,2.0,1,30,48,True,magnitude
+0003EB23,Fortify Barter,Tundra Cotton,Base,5,1,1,1,You haggle for <mag>% better prices for <dur> seconds.,2.0,1,30,48,True,magnitude
+0003EB1C,Fortify Block,Aster Bloom Core,CC,1,1.27,1.25,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Bleeding Crown,Base,2,1,1,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Boar Tusk,DB,3,1,1,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Pearl,Base,4,1,1,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Slaughterfish Scales,Base,5,1,1,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Tundra Cotton,Base,6,1,1,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Briar Heart,Base,7,1,0.5,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1C,Fortify Block,Honeycomb,Base,8,1,0.5,1,Blocking absorbs <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB01,Fortify Carry Weight,Coda Flower,CC,1,1.27,1.25,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Kagouti Hide,CC,2,1.27,1.25,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Marshmerrow,CC,3,1.27,1.25,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Worm's Head Cap,CC,4,1.27,1.25,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Creep Cluster,Base,5,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Giant's Toe,Base,6,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Hawk Beak,Base,7,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Netch Jelly,DB,8,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Poison Bloom,DG,9,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,River Betty,Base,10,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Scaly Pholiota,Base,11,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Steel-Blue Entoloma,CC,12,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Trama Root,DB,13,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB01,Fortify Carry Weight,Wisp Wrappings,Base,14,1,1,1,Carrying capacity increases by <mag> for <dur> seconds.,0.15,4,300,208,True,magnitude
+0003EB25,Fortify Conjuration,Congealed Putrescence,CC,1,1.22,1.2,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Sload Soap,CC,2,1.22,1.2,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Ancestor Moth Wing,DG,3,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Berit's Ashes,Base,4,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Blue Butterfly Wing,Base,5,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Blue Mountain Flower,Base,6,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Bone Meal,Base,7,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Chaurus Hunter Antennae,DG,8,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Frost Salts,Base,9,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Hagraven Feathers,Base,10,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB25,Fortify Conjuration,Lavender,Base,11,1,1,1,Conjurations spells last <mag>% longer for <dur> seconds.,0.25,5,60,75,True,magnitude
+0003EB26,Fortify Destruction,Comberry,CC,1,1.22,1.2,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Daedra Venin,CC,2,1.22,1.2,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Ash Creep Cluster,DB,3,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Beehive Husk,Base,4,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Glow Dust,Base,5,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Glowing Mushroom,Base,6,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Steel-Blue Entoloma,CC,7,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Wisp Wrappings,Base,8,1,1,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Ectoplasm,Base,9,1,0.8,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB26,Fortify Destruction,Nightshade,Base,10,1,0.8,1,Destruction spells are <mag>% stronger for <dur> seconds.,0.5,5,60,151,True,magnitude
+0003EB29,Fortify Enchanting,Dreugh Wax,CC,1,2.14,2.0,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Stoneflower Petals,CC,2,2.14,2.0,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Ancestor Moth Wing,DG,3,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Blue Butterfly Wing,Base,4,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Chaurus Hunter Antennae,DG,5,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Hagraven Claw,Base,6,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Snowberries,Base,7,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Spawn Ash,DB,8,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EB29,Fortify Enchanting,Spriggan Sap,Base,9,1,1,1,"For <dur> seconds, items are enchanted <mag>% stronger.",0.6,1,30,14,True,magnitude
+0003EAF3,Fortify Health,Fungus Stalk,CC,1,7.5,1.25,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Heart of Order,CC,2,7.5,1.25,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Hydnum Azure Giant Spore,CC,3,7.5,1.25,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Void Essence,CC,4,7.5,1.25,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Ambrosia,CC,5,1.27,1.25,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Boar Tusk,DB,6,5.9,1,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Giant's Toe,Base,7,5.9,1,5.0,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Bear Claws,Base,8,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Blue Mountain Flower,Base,9,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Glowing Mushroom,Base,10,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Hanging Moss,Base,11,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Wheat,Base,12,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EAF3,Fortify Health,Yellow Mountain Flower,DG,13,1,1,1,Health is increased by <mag> points for <dur> seconds.,0.35,4,60,82,True,magnitude
+0003EB1E,Fortify Heavy Armor,Bog Beacon,CC,1,1.56,1.5,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Gnarl Bark,CC,2,1.56,1.5,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Bliss Bug Thorax,CC,3,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Ice Wraith Teeth,Base,4,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Sabre Cat Tooth,Base,5,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Slaughterfish Scales,Base,6,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,Thistle Branch,Base,7,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1E,Fortify Heavy Armor,White Cap,Base,8,1,1,1,Increase Heavy Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB27,Fortify Illusion,Watcher's Eye,CC,1,5.87,5.0,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Dwarven Oil,Base,2,1,1,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Mora Tapinella,Base,3,1,1,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Scaly Pholiota,Base,4,1,1,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Taproot,Base,5,1,1,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Dragon's Tongue,Base,6,1,1,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB27,Fortify Illusion,Bliss Bug Thorax,CC,7,0.21,0.25,1,Illusion spells are <mag>% stronger for <dur> seconds.,0.4,4,60,94,True,magnitude
+0003EB1F,Fortify Light Armor,Aster Bloom Core,CC,1,2.14,2.0,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Withering Moon,CC,2,1.56,1.5,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Ash Hopper Jelly,DB,3,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Beehive Husk,Base,4,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Felsaad Tern Feathers,DB,5,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Hawk Feathers,Base,6,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Honeycomb,Base,7,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Luna Moth Wing,Base,8,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB1F,Fortify Light Armor,Skeever Tail,Base,9,1,1,1,Increases Light Armor skill by <mag> points for <dur> seconds.,0.5,2,60,55,True,magnitude
+0003EB21,Fortify Lockpicking,Worm's Head Cap,CC,1,1.56,1.5,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EB21,Fortify Lockpicking,Ashen Grass Pod,DB,2,1,1,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EB21,Fortify Lockpicking,Falmer Ear,Base,3,1,1,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EB21,Fortify Lockpicking,Namira's Rot,Base,4,1,1,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EB21,Fortify Lockpicking,Pine Thrush Egg,Base,5,1,1,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EB21,Fortify Lockpicking,Spider Egg,Base,6,1,1,1,Lockpicking is <mag>% easier for <dur> seconds.,0.5,2,30,25,True,magnitude
+0003EAF8,Fortify Magicka,Salmon Roe,HF,1,1.05,12.5,0.08,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Blind Watcher's Eye,CC,2,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Blister Pod Cap,CC,3,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Hunger Tongue,CC,4,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Lichor,CC,5,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Red Kelp Gas Bladder,CC,6,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Saltrice,CC,7,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Stoneflower Petals,CC,8,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Watcher's Eye,CC,9,1.27,1.25,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Briar Heart,Base,10,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Ectoplasm,Base,11,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Emperor Parasol Moss,DB,12,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Histcarp,Base,13,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Jazbay Grapes,Base,14,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Red Mountain Flower,Base,15,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Tundra Cotton,Base,16,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF8,Fortify Magicka,Void Salts,Base,17,1,1,1,Magicka is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EB1B,Fortify Marksman,Corkbulb Root,CC,1,1.27,1.25,1,Bows do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1B,Fortify Marksman,Canis Root,Base,2,1,1,1,Bows do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1B,Fortify Marksman,Elves Ear,Base,3,1,1,1,Bows do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1B,Fortify Marksman,Juniper Berries,Base,4,1,1,1,Bows do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1B,Fortify Marksman,Spider Egg,Base,5,1,1,1,Bows do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Heart of Order,CC,1,1.27,1.25,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Stoneflower Petals,CC,2,1.27,1.25,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Bear Claws,Base,3,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Canis Root,Base,4,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Hanging Moss,Base,5,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Hawk Feathers,Base,6,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Rock Warbler Egg,Base,7,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB19,Fortify One-handed,Small Pearl,Base,8,1,1,1,One-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB20,Fortify Pickpocket,Blue Dartwing,Base,1,1,1,1,Pickpocketing is <mag>% easier for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB20,Fortify Pickpocket,Kresh Fiber,CC,2,1.27,1.25,1,Pickpocketing is <mag>% easier for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB20,Fortify Pickpocket,Nordic Barnacle,Base,3,1,1,1,Pickpocketing is <mag>% easier for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB20,Fortify Pickpocket,Orange Dartwing,Base,4,1,1,1,Pickpocketing is <mag>% easier for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB20,Fortify Pickpocket,Slaughterfish Egg,Base,5,1,1,1,Pickpocketing is <mag>% easier for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Hackle-Lo Leaf,CC,1,1.27,1.25,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Yellow Mountain Flower,DG,2,1.27,1.25,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Abecean Longfin,Base,3,1,1,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Cyrodilic Spadetail,Base,4,1,1,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Salt Pile,Base,5,1,1,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Small Antlers,Base,6,1,1,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB28,Fortify Restoration,Small Pearl,Base,7,1,1,1,Restoration spells are <mag>% stronger for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1D,Fortify Smithing,Dreugh Wax,CC,1,1.27,1.25,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB1D,Fortify Smithing,Gold Kanet,CC,2,1.27,1.25,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB1D,Fortify Smithing,Blisterwort,Base,3,1,1,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB1D,Fortify Smithing,Glowing Mushroom,Base,4,1,1,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB1D,Fortify Smithing,Sabre Cat Tooth,Base,5,1,1,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB1D,Fortify Smithing,Spriggan Sap,Base,6,1,1,1,"For <dur> seconds, weapon and armor improving is <mag>% better.",0.75,4,30,82,True,magnitude
+0003EB22,Fortify Sneak,Kresh Fiber,CC,1,1.27,1.25,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Roobrush,CC,2,1.27,1.25,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Abecean Longfin,Base,3,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Ashen Grass Pod,DB,4,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Frost Mirriam,Base,5,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Hawk Feathers,Base,6,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Human Flesh,Base,7,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Powdered Mammoth Tusk,Base,8,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Purple Mountain Flower,Base,9,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB22,Fortify Sneak,Beehive Husk,Base,10,1,1,1,You are <mag>% harder to detect for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EAF9,Fortify Stamina,Boar Tusk,DB,1,7.5,1.25,5.0,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Fungus Stalk,CC,2,7.5,1.25,5.0,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Void Essence,CC,3,7.5,1.25,5.0,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Scrib Jerky,CC,4,1.27,1.25,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Chaurus Eggs,Base,5,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Garlic,Base,6,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Large Antlers,Base,7,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Lavender,Base,8,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Slaughterfish Egg,Base,9,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EAF9,Fortify Stamina,Torchbug Thorax,Base,10,1,1,1,Stamina is increased by <mag> points for <dur> seconds.,0.3,4,60,71,True,magnitude
+0003EB1A,Fortify Two-handed,Heart of Order,CC,1,1.27,1.25,1,Two-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1A,Fortify Two-handed,Dragon's Tongue,Base,2,1,1,1,Two-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1A,Fortify Two-handed,Emperor Parasol Moss,DB,3,1,1,1,Two-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1A,Fortify Two-handed,Fly Amanita,Base,4,1,1,1,Two-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EB1A,Fortify Two-handed,Troll Fat,Base,5,1,1,1,Two-handed weapons do <mag>% more damage for <dur> seconds.,0.5,4,60,118,True,magnitude
+00073F29,Frenzy,Dreugh Wax,CC,1,2.14,1,2.0,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Hypha Facia,CC,2,2.14,1,2.0,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Wisp Stalk Caps,CC,3,2.14,1,2.0,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Blisterwort,Base,4,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Boar Tusk,DB,5,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Falmer Ear,Base,6,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Fly Amanita,Base,7,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Hagraven Feathers,Base,8,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Human Heart,Base,9,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Mort Flesh,CC,10,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+00073F29,Frenzy,Troll Fat,Base,11,1,1,1,Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.,15.0,1,10,107,False,magnitude
+0003EB3D,Invisibility,Screaming Maw,CC,1,4.6,1,4.0,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Bittergreen Petals,CC,2,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Blister Pod Cap,CC,3,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Daedra Silk,CC,4,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Elytra Ichor,CC,5,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Flame Stalk,CC,6,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Redwort Flower,CC,7,1.56,1,1.5,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Ash Creep Cluster,DB,8,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Chaurus Eggs,Base,9,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Crimson Nirnroot,Base,10,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Green Butterfly Wing,CC,11,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Ice Wraith Teeth,Base,12,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Luna Moth Wing,Base,13,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Nirnroot,Base,14,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+0003EB3D,Invisibility,Vampire Dust,Base,15,1,1,1,Invisibility for <dur> seconds.,100.0,0,4,261,True,duration
+FExxx846,Light,Alocasia Fruit,CC,1,1,1,1,Emits a small light that lasts for <dur> seconds.,0.5,0,60,25,True,duration
+FExxx846,Light,Blind Watcher's Eye,CC,2,1,1,1,Emits a small light that lasts for <dur> seconds.,0.5,0,60,25,True,duration
+FExxx846,Light,Daedroth Teeth,CC,3,1,1,1,Emits a small light that lasts for <dur> seconds.,0.5,0,60,25,True,duration
+FExxx846,Light,Hydnum Azure Giant Spore,CC,4,1,1,1,Emits a small light that lasts for <dur> seconds.,0.5,0,60,25,True,duration
+0010AA4A,Lingering Damage Health,Rot Scale,CC,1,3.34,1,3.0,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Chokeberry,CC,2,2.14,2.0,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Luminous Russula,CC,3,2.14,2.0,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Roobrush,CC,4,2.14,2.0,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Imp Stool,Base,5,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Mora Tapinella,Base,6,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Orange Dartwing,Base,7,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Scathecraw,DB,8,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Slaughterfish Egg,Base,9,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Slaughterfish Scales,Base,10,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010AA4A,Lingering Damage Health,Thorn Hook,CC,11,1,1,1,Causes <mag> points of poison damage for <dur> seconds.,12.0,1,10,86,False,magnitude
+0010DE5F,Lingering Damage Magicka,Ogre's Teeth,CC,1,2.14,2.0,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Scalon Fin,CC,2,2.14,2.0,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Hagraven Claw,Base,3,1,1,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Purple Mountain Flower,Base,4,1,1,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Swamp Fungal Pod,Base,5,1,1,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Torchbug Thorax,Base,6,1,1,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5F,Lingering Damage Magicka,Wheat,Base,7,1,1,1,Drains the target's Magicka by <mag> points per second for <dur> seconds.,10.0,1,10,71,False,magnitude
+0010DE5E,Lingering Damage Stamina,Bittergreen Petals,CC,1,2.14,2.0,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Coda Flower,CC,2,2.14,2.0,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Daedra Silk,CC,3,2.14,2.0,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Kagouti Hide,CC,4,2.14,2.0,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Luminous Russula,CC,5,2.14,2.0,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Butterfly Wing,Base,6,1,1,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Chicken's Egg,Base,7,1,1,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Hawk's Egg,HF,8,1,1,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Nightshade,Base,9,1,1,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+0010DE5E,Lingering Damage Stamina,Small Antlers,Base,10,1,1,1,Drain the target's Stamina by <mag> points per second for <dur> seconds.,1.8,1,10,12,False,magnitude
+FExxx803,Night Eye,Blister Pod Cap,CC,1,1,1,1,Improved night vision for <dur> seconds.,0.75,0,60,38,True,duration
+FExxx803,Night Eye,Daedra Silk,CC,2,1,1,1,Improved night vision for <dur> seconds.,0.75,0,60,38,True,duration
+FExxx803,Night Eye,Kagouti Hide,CC,3,1,1,1,Improved night vision for <dur> seconds.,0.75,0,60,38,True,duration
+FExxx803,Night Eye,Watcher's Eye,CC,4,1,1,1,Improved night vision for <dur> seconds.,0.75,0,60,38,True,duration
+FExxx803,Night Eye,Worm's Head Cap,CC,5,1,1,1,Improved night vision for <dur> seconds.,0.75,0,60,38,True,duration
+00073F30,Paralysis,Aster Bloom Core,CC,1,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Corkbulb Root,CC,2,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Daedra Silk,CC,3,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Daedra Venin,CC,4,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Fire Petal,CC,5,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Gold Kanet,CC,6,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Hackle-Lo Leaf,CC,7,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Scrib Jerky,CC,8,1.56,1,1.5,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Briar Heart,Base,9,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Canis Root,Base,10,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Gleamblossom,DG,11,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Human Flesh,Base,12,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Imp Stool,Base,13,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Netch Jelly,DB,14,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Purple Butterfly Wing,CC,15,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Rot Scale,CC,16,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Swamp Fungal Pod,Base,17,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F30,Paralysis,Thorn Hook,CC,18,1,1,1,Target is paralyzed for <dur> seconds.,500.0,0,1,285,False,duration
+00073F26,Ravage Health,Chokeberry,CC,1,3.34,1.5,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Congealed Putrescence,CC,2,3.34,1.5,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Daedra Venin,CC,3,3.34,1.5,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Gold Kanet,CC,4,3.34,1.5,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Cyrodilic Spadetail,Base,5,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Eye of Sabre Cat,Base,6,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Giant Lichen,Base,7,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Jazbay Grapes,Base,8,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Scathecraw,DB,9,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Silverside Perch,Base,10,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F26,Ravage Health,Skeever Tail,Base,11,1,1,1,Causes <mag> points of concentrated poison damage.,0.4,2,10,6,False,magnitude
+00073F27,Ravage Magicka,Alocasia Fruit,CC,1,1.56,1.5,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Coda Flower,CC,2,1.56,1.5,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Frost Mirriam,Base,3,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Grass Pod,Base,4,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Lavender,Base,5,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Orange Dartwing,Base,6,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Red Mountain Flower,Base,7,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Scathecraw,DB,8,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Spawn Ash,DB,9,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,White Cap,Base,10,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F27,Ravage Magicka,Wild Grass Pod,CC,11,1,1,1,Concentrated poison damages maximum magicka by <mag> points.,1.0,2,10,15,False,magnitude
+00073F23,Ravage Stamina,Deathbell,Base,1,2.1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Bungler's Bane,CC,2,3.34,1.5,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Hypha Facia,CC,3,3.34,1.5,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Bee,Base,4,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Berit's Ashes,Base,5,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Bone Meal,Base,6,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Honeycomb,Base,7,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Scathecraw,DB,8,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Spawn Ash,DB,9,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+00073F23,Ravage Stamina,Thistle Branch,Base,10,1,1,1,Concentrated poison damages maximum stamina by <mag> points.,1.6,2,10,24,False,magnitude
+0003EB06,Regenerate Health,Screaming Maw,CC,1,0.11,4.0,0.03,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Alocasia Fruit,CC,2,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Ambrosia,CC,3,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Gnarl Bark,CC,4,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Hydnum Azure Giant Spore,CC,5,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Minotaur Horn,CC,6,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Ogre's Teeth,CC,7,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Void Essence,CC,8,1.22,1.2,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Emperor Parasol Moss,DB,9,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Garlic,Base,10,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Gleamblossom,DG,11,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Juniper Berries,Base,12,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Luna Moth Wing,Base,13,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Namira's Rot,Base,14,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Nordic Barnacle,Base,15,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Purple Butterfly Wing,CC,16,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Vampire Dust,Base,17,1,1,1,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB06,Regenerate Health,Thorn Hook,CC,18,0.32,0.6,0.6,Health regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Screaming Maw,CC,1,0.78,4.0,0.2,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Lichor,CC,2,1.22,1.2,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Minotaur Horn,CC,3,1.22,1.2,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Scrib Jelly,CC,4,1.22,1.2,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Dwarven Oil,Base,5,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Fire Salts,Base,6,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Garlic,Base,7,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Jazbay Grapes,Base,8,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Moon Sugar,Base,9,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Purple Butterfly Wing,CC,10,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Salmon Roe,HF,11,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Salt Pile,Base,12,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Taproot,Base,13,1,1,1,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB07,Regenerate Magicka,Thorn Hook,CC,14,0.32,0.6,0.6,Magicka regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Alocasia Fruit,CC,1,1.22,1.2,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Daedroth Teeth,CC,2,1.22,1.2,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Red Kelp Gas Bladder,CC,3,1.22,1.2,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Scrib Jelly,CC,4,1.22,1.2,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Wisp Stalk Caps,CC,5,1.22,1.2,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Bee,Base,6,1,1,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Fly Amanita,Base,7,1,1,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Mora Tapinella,Base,8,1,1,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Purple Butterfly Wing,CC,9,1,1,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EB08,Regenerate Stamina,Scaly Pholiota,Base,10,1,1,1,Stamina regenerates <mag>% faster for <dur> seconds.,0.1,5,300,177,True,magnitude
+0003EAEA,Resist Fire,Ashen Grass Pod,DB,1,1.36,1.33,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Fire Petal,CC,2,1.36,1.33,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Gnarl Bark,CC,3,1.36,1.33,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Sload Soap,CC,4,1.36,1.33,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Ash Creep Cluster,DB,5,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Berit's Ashes,Base,6,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Bliss Bug Thorax,CC,7,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Bone Meal,Base,8,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Dragon's Tongue,Base,9,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Elves Ear,Base,10,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Fire Salts,Base,11,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Fly Amanita,Base,12,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Mudcrab Chitin,Base,13,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Snowberries,Base,14,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEA,Resist Fire,Spawn Ash,DB,15,1,1,1,Resist <mag>% of fire damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Daedroth Teeth,CC,1,1.36,1.33,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Flame Stalk,CC,2,1.36,1.33,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Hydnum Azure Giant Spore,CC,3,1.36,1.33,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Redwort Flower,CC,4,1.36,1.33,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Frost Mirriam,Base,5,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Frost Salts,Base,6,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Hawk Beak,Base,7,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Moon Sugar,Base,8,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Purple Mountain Flower,Base,9,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Silverside Perch,Base,10,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Slaughterfish Scales,Base,11,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Small Pearl,Base,12,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Snowberries,Base,13,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Steel-Blue Entoloma,CC,14,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEB,Resist Frost,Thistle Branch,Base,15,1,1,1,Resist <mag>% of frost damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+00039E51,Resist Magic,Aster Bloom Core,CC,1,1.22,1.2,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Bungler's Bane,CC,2,1.22,1.2,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Hypha Facia,CC,3,1.22,1.2,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Bleeding Crown,Base,4,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Chicken's Egg,Base,5,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Crimson Nirnroot,Base,6,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Felsaad Tern Feathers,DB,7,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Gleamblossom,DG,8,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Hagraven Claw,Base,9,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Hawk's Egg,HF,10,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Lavender,Base,11,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Nirnroot,Base,12,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Tundra Cotton,Base,13,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Void Salts,Base,14,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00039E51,Resist Magic,Wisp Wrappings,Base,15,1,1,1,Resist <mag>% of magic for <dur> seconds.,1.0,1,60,51,True,magnitude
+00090041,Resist Poison,Minotaur Horn,CC,1,1.27,1.25,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Ogre's Teeth,CC,2,1.27,1.25,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Charred Skeever Hide,Base,3,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Falmer Ear,Base,4,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Garlic,Base,5,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Grass Pod,Base,6,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Mudcrab Chitin,Base,7,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Slaughterfish Egg,Base,8,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Troll Fat,Base,9,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Wild Grass Pod,CC,10,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Yellow Mountain Flower,DG,11,1,1,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Beehive Husk,Base,12,0.46,0.5,1,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+00090041,Resist Poison,Thistle Branch,Base,13,0.1,0.75,0.0,Resist <mag>% of poison for <dur> seconds.,0.5,4,60,118,True,magnitude
+0003EAEC,Resist Shock,Corkbulb Root,CC,1,1.36,1.33,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Kagouti Hide,CC,2,1.36,1.33,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Ash Hopper Jelly,DB,3,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Blue Dartwing,Base,4,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Glow Dust,Base,5,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Glowing Mushroom,Base,6,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Hawk Beak,Base,7,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Pearl,Base,8,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Pine Thrush Egg,Base,9,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Snowberries,Base,10,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EAEC,Resist Shock,Swamp Fungal Pod,Base,11,1,1,1,Resist <mag>% of shock damage for <dur> seconds.,0.5,3,60,86,True,magnitude
+0003EB15,Restore Health,Ambrosia,CC,1,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Corkbulb Root,CC,2,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Flame Stalk,CC,3,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Heart of Order,CC,4,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Marshmerrow,CC,5,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Saltrice,CC,6,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Void Essence,CC,7,1.22,1.2,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Ash Hopper Jelly,DB,8,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Blue Dartwing,Base,9,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Blue Mountain Flower,Base,10,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Butterfly Wing,Base,11,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Charred Skeever Hide,Base,12,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Daedra Heart,Base,13,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Eye of Sabre Cat,Base,14,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Felsaad Tern Feathers,DB,15,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Rock Warbler Egg,Base,16,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Swamp Fungal Pod,Base,17,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Wheat,Base,18,1,1,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Blisterwort,Base,19,0.57,0.6,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB15,Restore Health,Imp Stool,Base,20,0.57,0.6,1,Restore <mag> points of Health.,0.5,5,0,21,True,magnitude
+0003EB17,Restore Magicka,Blister Pod Cap,CC,1,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Bog Beacon,CC,2,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Comberry,CC,3,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Congealed Putrescence,CC,4,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Elytra Ichor,CC,5,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Fungus Stalk,CC,6,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Lichor,CC,7,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Withering Moon,CC,8,1.22,1.2,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Briar Heart,Base,9,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Creep Cluster,Base,10,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Dwarven Oil,Base,11,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Ectoplasm,Base,12,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Elves Ear,Base,13,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Fire Salts,Base,14,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Frost Salts,Base,15,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Giant Lichen,Base,16,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Grass Pod,Base,17,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Green Butterfly Wing,CC,18,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Human Flesh,Base,19,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Moon Sugar,Base,20,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Mora Tapinella,Base,21,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Pearl,Base,22,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Red Mountain Flower,Base,23,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Steel-Blue Entoloma,CC,24,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Taproot,Base,25,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Vampire Dust,Base,26,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,White Cap,Base,27,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB17,Restore Magicka,Wild Grass Pod,CC,28,1,1,1,Restore <mag> points of Magicka.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Netch Jelly,DB,1,1,2.0,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Chokeweed,CC,2,1.22,1.2,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Hackle-Lo Leaf,CC,3,1.22,1.2,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Saltrice,CC,4,1.22,1.2,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Scrib Jerky,CC,5,1.22,1.2,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Bee,Base,6,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Charred Skeever Hide,Base,7,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Eye of Sabre Cat,Base,8,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Hawk Beak,Base,9,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Histcarp,Base,10,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Honeycomb,Base,11,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Large Antlers,Base,12,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Mudcrab Chitin,Base,13,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Orange Dartwing,Base,14,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Pearl,Base,15,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Pine Thrush Egg,Base,16,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Powdered Mammoth Tusk,Base,17,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Purple Mountain Flower,Base,18,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Sabre Cat Tooth,Base,19,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Silverside Perch,Base,20,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Small Pearl,Base,21,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Torchbug Thorax,Base,22,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Wisp Wrappings,Base,23,1,1,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Bear Claws,Base,24,0.78,0.8,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+0003EB16,Restore Stamina,Salmon Roe,HF,25,0.36,0.4,1,Restore <mag> Stamina.,0.6,5,0,25,True,magnitude
+00073F25,Slow,Large Antlers,Base,1,1.75,1,6.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Green Butterfly Wing,CC,2,0.57,1,6.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Rot Scale,CC,3,0.26,1,3.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Bungler's Bane,CC,4,2.14,1,2.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Elytra Ichor,CC,5,2.14,1,2.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Kresh Fiber,CC,6,2.14,1,2.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Worm's Head Cap,CC,7,2.14,1,2.0,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Burnt Spriggan Wood,DB,8,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Deathbell,Base,9,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Poison Bloom,DG,10,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,River Betty,Base,11,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Salt Pile,Base,12,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+00073F25,Slow,Trama Root,DB,13,1,1,1,Target moves at 50% speed for <dur> seconds.,1.0,50,5,247,False,duration
+FExxx812,Spell Absorption,Blind Watcher's Eye,CC,1,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Comberry,CC,2,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Daedra Venin,CC,3,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Fire Petal,CC,4,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Lichor,CC,5,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Watcher's Eye,CC,6,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+FExxx812,Spell Absorption,Withering Moon,CC,7,1,1,1,Absorb <mag>% of the magicka from hostile spells for <dur> seconds.,0.1,50,60,380,True,duration
+0003AC2D,Waterbreathing,Salmon Roe,HF,1,15.4,1,12.0,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Fungus Stalk,CC,2,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Hackle-Lo Leaf,CC,3,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Luminous Russula,CC,4,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Red Kelp Gas Bladder,CC,5,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Scalon Fin,CC,6,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Scrib Jerky,CC,7,1.67,1,1.6,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Chicken's Egg,Base,8,1,1,1,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Hawk's Egg,HF,9,1,1,1,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Histcarp,Base,10,1,1,1,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+0003AC2D,Waterbreathing,Nordic Barnacle,Base,11,1,1,1,Can breathe underwater for <dur> seconds.,30.0,0,5,100,True,duration
+00073F2D,Weakness to Fire,Hunger Tongue,CC,1,2.93,1.33,2.0,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Congealed Putrescence,CC,2,1.36,1.33,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Flame Stalk,CC,3,1.36,1.33,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Imp Gall,CC,4,1.36,1.33,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Bleeding Crown,Base,5,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Bliss Bug Thorax,CC,6,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Burnt Spriggan Wood,DB,7,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Frost Salts,Base,8,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Ice Wraith Teeth,Base,9,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Juniper Berries,Base,10,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Moon Sugar,Base,11,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2D,Weakness to Fire,Powdered Mammoth Tusk,Base,12,1,1,1,Target is <mag>% weaker to fire damage for <dur> seconds.,0.6,3,30,48,False,magnitude
+00073F2E,Weakness to Frost,Chokeweed,CC,1,1.36,1.33,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Gold Kanet,CC,2,1.36,1.33,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Abecean Longfin,Base,3,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Ash Hopper Jelly,DB,4,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Fire Salts,Base,5,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Ice Wraith Teeth,Base,6,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,White Cap,Base,7,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F2E,Weakness to Frost,Elves Ear,Base,8,1,1,1,Target is <mag>% weaker to frost damage for <dur> seconds.,0.5,3,30,40,False,magnitude
+00073F51,Weakness to Magic,Dreugh Wax,CC,1,1.56,1.5,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Kresh Fiber,CC,2,1.56,1.5,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Marshmerrow,CC,3,1.56,1.5,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Roobrush,CC,4,1.56,1.5,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Creep Cluster,Base,5,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Dwarven Oil,Base,6,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Jazbay Grapes,Base,7,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Rock Warbler Egg,Base,8,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Salt Pile,Base,9,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Scaly Pholiota,Base,10,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Taproot,Base,11,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F51,Weakness to Magic,Torchbug Thorax,Base,12,1,1,1,Target is <mag>% weaker to magic for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Chokeberry,CC,1,1.56,1.5,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Hypha Facia,CC,2,1.56,1.5,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Wisp Stalk Caps,CC,3,1.56,1.5,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Abecean Longfin,Base,4,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Bleeding Crown,Base,5,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Chaurus Eggs,Base,6,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Deathbell,Base,7,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Giant Lichen,Base,8,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Pine Thrush Egg,Base,9,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Sabre Cat Tooth,Base,10,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00090042,Weakness to Poison,Small Antlers,Base,11,1,1,1,Target is <mag>% weaker to poison for <dur> seconds.,1.0,2,30,51,False,magnitude
+00073F2F,Weakness to Shock,Ogre's Teeth,CC,1,1.36,1.33,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Stoneflower Petals,CC,2,1.36,1.33,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Ashen Grass Pod,DB,3,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Bee,Base,4,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Giant Lichen,Base,5,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Hagraven Feathers,Base,6,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Trama Root,DB,7,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
+00073F2F,Weakness to Shock,Void Salts,Base,8,1,1,1,Target is <mag>% weaker to shock damage for <dur> seconds.,0.7,3,30,56,False,magnitude
